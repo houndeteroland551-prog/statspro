@@ -1,0 +1,12 @@
+Package: statspro
+Title: Simplified Descriptive Statistics
+Version: 0.1.0
+Authors@R: 
+    person("Roland", "HOUNDETE", , "houndeteroland551@gmail.com", role = c("aut", "cre"))
+Description: Provides simple and useful functions for descriptive statistics,
+    including mode calculation, coefficient of variation, outlier detection,
+    and enhanced data summaries.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
